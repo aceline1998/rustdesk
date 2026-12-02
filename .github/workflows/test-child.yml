@@ -1,0 +1,12 @@
+name: Test Child
+on:
+  workflow_call:
+    inputs:
+      foo:
+        type: string
+        default: "bar"
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "child ${{ inputs.foo }}"

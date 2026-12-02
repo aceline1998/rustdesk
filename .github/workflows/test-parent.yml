@@ -1,9 +1,0 @@
-name: Test Parent
-on:
-  workflow_dispatch:
-jobs:
-  call:
-    uses: ./.github/workflows/test-child.yml
-    secrets: inherit
-    with:
-      foo: "hi"

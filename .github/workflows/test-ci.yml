@@ -1,0 +1,3 @@
+name: Test CI
+on:/n  workflow_dispatch:/njobs:/n  hello:/n    runs-on: ubuntu-latest
+    steps:/n      - run: echo hello
